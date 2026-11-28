@@ -1,6 +1,6 @@
 # Dataset downloads
 
-Download the ZIP archives below or browse all 13 files on the [GitHub Release page](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/tag/data-2026-11-27).
+Download the ZIP archives below or browse all 15 files on the [GitHub Release page](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/tag/data-2026-11-27).
 
 ## LHCII and APC
 
@@ -17,3 +17,8 @@ Download the ZIP archives below or browse all 13 files on the [GitHub Release pa
 - [Perovskite_Film_SR_20261110.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Perovskite_Film_SR_20261110.zip)
 - [Perovskite_Film_SR_20261122.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Perovskite_Film_SR_20261122.zip)
 - [Perovskite_Film_SR_Origin.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Perovskite_Film_SR_Origin.zip)
+- [Film_Thickness_and_Uniform_Measurement.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Film_Thickness_and_Uniform_Measurement.zip)
+
+## Liquid perovskite
+
+- [Perovskite_Liquid.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Perovskite_Liquid.zip)
