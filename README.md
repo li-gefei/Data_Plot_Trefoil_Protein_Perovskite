@@ -1,6 +1,16 @@
 # Dataset downloads
 
-Download the ZIP archives below or browse all 15 files on the [GitHub Release page](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/tag/data-2026-11-27).
+Download the files below or browse the [GitHub Release page](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/tag/data-2026-11-27).
+
+## Controls and stability
+
+| Dataset | Data | Figure |
+| --- | --- | --- |
+| Chlorobenzene | [Chlorobenzene.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Chlorobenzene.zip) | |
+| PS film white light | [PS_Film_White_Light.npz](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/PS_Film_White_Light.npz) | [PS_Film_White_Light.svg](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/PS_Film_White_Light.svg) |
+| Power stability | [Power_Stability.npz](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Power_Stability.npz) | [Power_Stability.svg](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Power_Stability.svg) |
+| Beam center fluctuation | [Beam_Center_Fluctuation.npz](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Beam_Center_Fluctuation.npz) | [Beam_Center_Fluctuation.svg](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Beam_Center_Fluctuation.svg) |
+| FWHM fluctuation | [FWHM_Fluctuation.npz](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/FWHM_Fluctuation.npz) | [FWHM_Fluctuation.svg](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/FWHM_Fluctuation.svg) |
 
 ## LHCII and APC
 
