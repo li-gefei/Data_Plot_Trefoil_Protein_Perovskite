@@ -28,6 +28,7 @@ Download the files below or browse the [GitHub Release page](https://github.com/
 - [Perovskite_Film_SR_20261122.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Perovskite_Film_SR_20261122.zip)
 - [Perovskite_Film_SR_Origin.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Perovskite_Film_SR_Origin.zip)
 - [Film_Thickness_and_Uniform_Measurement.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Film_Thickness_and_Uniform_Measurement.zip)
+- [Thin_Film_Simulation.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Thin_Film_Simulation.zip)
 
 ## Liquid perovskite
 
