@@ -23,6 +23,8 @@ Download the files below or browse the [GitHub Release page](https://github.com/
 | 19° / 109° | [LHCII_19_109.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/LHCII_19_109.zip) | [APC_19_109.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/APC_19_109.zip) |
 | 20° / 110° | [LHCII_20_110.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/LHCII_20_110.zip) | [APC_20_110.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/APC_20_110.zip) |
 
+- [CL_APC_12092026.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/CL_APC_12092026.zip)
+
 ## Perovskite films
 
 - [Perovskite_Film_SR_20261110.zip](https://github.com/li-gefei/Data_Plot_Trefoil_Protein_Perovskite/releases/download/data-2026-11-27/Perovskite_Film_SR_20261110.zip)
